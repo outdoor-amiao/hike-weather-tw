@@ -3,7 +3,7 @@
 台灣百岳、小百岳、中級山、郊山與其他景點（步道／湖泊／稜線）共 367 個地點的天氣預報查詢工具，供登山行前參考。
 
 **線上使用：https://outdoor-amiao.github.io/hike-weather-tw/**
-短連結：https://amiao-bj4.s.gy/hike-weather-tw
+短連結：https://amiao.s.gy/hike
 
 ## 功能
 
