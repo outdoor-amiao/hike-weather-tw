@@ -1,6 +1,6 @@
 // 登山天氣查詢 PWA service worker
 // 版本號：改版時遞增，舊快取自動清除
-const VERSION = "v1-20261220";
+const VERSION = "v2-20261220";
 const SHELL_CACHE = `hike-shell-${VERSION}`;
 const DATA_CACHE = `hike-data-${VERSION}`;
 const SHELL = ["./", "./index.html", "./manifest.json", "./icons/icon.svg"];
