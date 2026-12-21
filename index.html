@@ -738,6 +738,18 @@ function Yge({fc:e,stat:t,onToggle:__ot,dayTag:__tag,isFirst:__first,bare:__bare
 .hw-embedded-chart{margin-top:8px}
 @media(prefers-reduced-motion:reduce){.hw-day-chevron{transition:none}}
 #__hikeTopBtn.show{display:flex}
+/*hw-sticky-fix-20261221: 左欄 sticky 失效修正（阿布錄影實測）
+  根因: (1) border-collapse:collapse 下 iOS Safari sticky 表格儲存格不黏;
+        (2) 祖先 overflow:hidden 建立 scroll container 干擾 sticky, 改 overflow:clip 只裁圓角不建捲動容器 */
+.hw-day-card{overflow:clip}
+.hw-selected-hour{overflow:clip}
+.hw-selected-scroll{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.hw-selected-table{border-collapse:separate;border-spacing:0}
+.hw-selected-sticky{position:sticky;left:0;z-index:5;background:var(--surface2);white-space:nowrap;box-shadow:8px 0 8px -8px rgba(0,0,0,.45),1px 0 0 var(--border)}
+table:has(>thead>tr>th.sticky){border-collapse:separate!important;border-spacing:0}
+table:has(>thead>tr>th.sticky)>thead>tr>th,table:has(>thead>tr>th.sticky)>tbody>tr>td{border-bottom:1px solid var(--border)}
+table:has(>thead>tr>th.sticky)>thead>tr>th:first-child,table:has(>thead>tr>th.sticky)>tbody>tr>td:first-child{position:sticky;left:0;z-index:5;background:var(--surface);white-space:nowrap;box-shadow:8px 0 8px -8px rgba(0,0,0,.45),1px 0 0 var(--border)}
+
 
 </style>
 <script>
